@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(KlangbildAnalyse VERSION 1.0.0)
+project(KlangbildAnalyse VERSION 1.1.0)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -30,6 +30,7 @@ juce_add_plugin(KlangbildAnalyse
     PLUGIN_CODE Kbay
     FORMATS ${KB_FORMATS}
     PRODUCT_NAME "Klangbild Analyse"
+    PLUGIN_NAME "KB Analyse"
     IS_SYNTH FALSE
     NEEDS_MIDI_INPUT FALSE
     NEEDS_MIDI_OUTPUT FALSE
